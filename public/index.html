@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>perj · tasks</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="app__header">
+        <h1 class="app__title">perj</h1>
+        <p class="app__subtitle">A tiny, zero-dependency task tracker.</p>
+      </header>
+
+      <form id="new-task" class="composer" autocomplete="off">
+        <input
+          id="new-task-input"
+          class="composer__input"
+          type="text"
+          name="title"
+          placeholder="What needs doing?"
+          aria-label="New task title"
+          required
+        />
+        <button class="composer__button" type="submit">Add</button>
+      </form>
+
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+
+      <ul id="task-list" class="tasks" aria-label="Task list"></ul>
+
+      <footer class="app__footer">
+        <span id="counter" class="counter"></span>
+      </footer>
+    </main>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

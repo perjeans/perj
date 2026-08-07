@@ -1,0 +1,11 @@
+{
+  "name": "perj",
+  "install": "npm install",
+  "terminals": [
+    {
+      "name": "perj server",
+      "command": "npm start"
+    }
+  ],
+  "ports": [3000]
+}
